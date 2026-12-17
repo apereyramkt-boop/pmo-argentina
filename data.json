@@ -1,0 +1,28 @@
+{
+  "sessions": [
+    {"id": 1, "number": "1", "topic": "Multi-Currency Balance", "trainerId": "liao-yumo", "date": "2026-12-11", "time": "11:00", "status": "Completed"},
+    {"id": 2, "number": "2", "topic": "Cut Off", "trainerId": "hu-mingcheng", "date": "2026-12-14", "time": "10:00", "status": "In Progress"},
+    {"id": 3, "number": "3", "topic": "Embedded Software", "trainerId": "german-ruscitti", "date": "2026-12-15", "time": "10:00", "status": "Planned"},
+    {"id": 4, "number": "4", "topic": "Software Annual Fee", "trainerId": "agustin-pereyra", "date": "2026-12-16", "time": "14:30", "status": "Planned"},
+    {"id": 5, "number": "5", "topic": "BS & TB Concepts", "trainerId": "liao-yumo", "date": "", "time": "", "status": "Planned"},
+    {"id": 6, "number": "6", "topic": "Audit Lesson", "trainerId": "agustin-pereyra", "date": "", "time": "", "status": "Planned"},
+    {"id": 7, "number": "7", "topic": "Fixed Rate Consideration", "trainerId": "lucas", "date": "", "time": "", "status": "Planned"}
+  ],
+  "people": [
+    {"id": "liao-yumo", "name": "Liao Yumo"},
+    {"id": "hu-mingcheng", "name": "Hu Mingcheng"},
+    {"id": "german-ruscitti", "name": "German Ruscitti"},
+    {"id": "agustin-pereyra", "name": "Agustín Pereyra"},
+    {"id": "lucas", "name": "Lucas"}
+  ],
+  "steps": [
+    {"name": "Confirm trainer and session date", "owner": "PMO", "offset": -10},
+    {"name": "Validate job card", "owner": "Trainer", "offset": -7},
+    {"name": "Send material to PMO", "owner": "Trainer", "offset": -4},
+    {"name": "Deliver session", "owner": "Trainer/PMO", "offset": 0},
+    {"name": "Send meeting minutes", "owner": "PMO", "offset": 1}
+  ],
+  "holidays": ["2026-12-24", "2026-12-25", "2026-12-31"],
+  "activity": [],
+  "lastModified": "2026-12-16T12:40:00Z"
+}
